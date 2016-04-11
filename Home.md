@@ -2,7 +2,7 @@ Welcome to the RegexDraft wiki!
 
 | Test  |        Name        |Result |
 |:-----:|:------------------:|:-----:|
-|  [1]  |  newUser           | FALSE |
+|  [1]  |  unknownUser       | FALSE |
 |  [2]  |  existingUser      | SUC   |
 |  [3]  |  correctPassword   | SUC   |
 |  [4]  |  incorrectPassword | FALSE |
