@@ -1,14 +1,6 @@
 Welcome to the RegexDraft wiki!
 
-| Test  |        Name        |Result |
-|:-----:|:------------------:|:-----:|
-|  [1]  |  unknownUser       | FALSE |
-|  [2]  |  existingUser      | SUC   |
-|  [3]  |  correctPassword   | SUC   |
-|  [4]  |  incorrectPassword | FALSE |
-|  [5]  |  activeSession     | SUC   |
-|  [6]  |  expiredSession    | FALSE |
-|  [7]  |  uniqueToken       | SUC   |
-|  [8]  |  existingToken     | FALSE |
-|  [9]  |             | SUC   |
-|  [10] |             | FALSE |
+|Test |Username     |Result |Test |Password |Result|Test |Session  |Result |Test |Token   |Result |
+|:---:|:-----------:|:-----:|:---:|:-------:|:----:|:---:|:-------:|:-----:|:---:|:------:|:-----:|
+|[1]  |unknown      |FALSE  |[3]  |correct  |SUC   |[5]  |active   |SUC    |[7]  |unique  |SUC    |
+|[2]  |existing     |SUC    |[4]  |incorrect|FALSE |[6]  |expired  |FALSE  |[8]  |existing|FALSE  |
